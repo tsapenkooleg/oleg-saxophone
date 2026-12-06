@@ -47,7 +47,7 @@ export default function App() {
         <ArtistImage className="hero-media" src={media.hero} fetchPriority="high" alt="Олег Цапенко играет на саксофоне на сцене" />
         <div className="hero-shade" />
         <div className="hero-copy">
-          <span className="eyebrow">Саксофонист · Бирск</span>
+          <span className="eyebrow">Саксофонист · Новый Уренгой</span>
           <h1>ОЛЕГ<br /><span>ЦАПЕНКО</span></h1>
           <p className="hero-tagline">Музыка, которую чувствуют</p>
           <p className="hero-events">Свадьбы <i>•</i> Юбилеи <i>•</i> Корпоративы</p>
@@ -116,11 +116,11 @@ export default function App() {
             <a className="button button--outline" href={contact.phone}>Позвонить <span>↗</span></a>
           </div>
           <p className="booking-note">Свадьбы, юбилеи, корпоративы и частные праздники.<br />Стоимость выступления — по запросу.</p>
-          <div className="contact-meta"><a href={contact.phone}>{contact.phoneLabel}</a><span>Бирск · Республика Башкортостан</span></div>
+          <div className="contact-meta"><a href={contact.phone}>{contact.phoneLabel}</a><span>Новый Уренгой · Ямало-Ненецкий автономный округ</span></div>
         </div>
       </section>
     </main>
-    <footer><span>Олег Цапенко <i>•</i> Саксофонист <i>•</i> Бирск</span><span>© 2026</span></footer>
+    <footer><span>Олег Цапенко <i>•</i> Саксофонист <i>•</i> Новый Уренгой</span><span>© 2026</span></footer>
     {photo && <PhotoDialog {...photo} onClose={() => setPhoto(null)} />}
   </>
 }

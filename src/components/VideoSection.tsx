@@ -22,7 +22,7 @@ export function VideoSection() {
         {error && <p className="video-error" role="status">Не удалось воспроизвести видео. <a href={media.videoAsset} target="_blank" rel="noreferrer">Открыть видео</a></p>}
         <div className="video-caption"><span>Живое выступление</span><span>01 / 01</span></div>
       </div>
-      <div className="video-note"><span className="quote-mark" aria-hidden="true">“</span><p>Саксофон умеет говорить там, где слов становится мало.</p><span className="line" /><span className="eyebrow">Бирск · Башкортостан</span></div>
+      <div className="video-note"><span className="quote-mark" aria-hidden="true">“</span><p>Саксофон умеет говорить там, где слов становится мало.</p><span className="line" /><span className="eyebrow">Новый Уренгой · ЯНАО</span></div>
     </div>
   </section>
 }
